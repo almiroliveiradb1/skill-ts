@@ -1,0 +1,29 @@
+{
+  "$schema": "https://agentskills.io/v1/skill.schema.json",
+  "id": "ts-api-generator",
+  "name": "TypeScript API Generator",
+  "version": "1.0.0",
+  "description": "Skill multi-agente para inicializar, estruturar arquitetura, configurar banco de dados e testes em APIs TypeScript.",
+  "authors": "Almir Fontenele",
+  "runtime": "node-ts",
+  "entrypoint": "subagents/supervisor.prompt.md",
+  "input": "./input-schema.json",
+  "output": "./output-schema.json",
+  "subagents": [
+    {
+      "id": "scaffold-agent",
+      "name": "Architect Specialist",
+      "prompt": "./subagents/scaffold.prompt.md"
+    },
+    {
+      "id": "database-agent",
+      "name": "Database Integrator",
+      "prompt": "./subagents/database.prompt.md"
+    },
+    {
+      "id": "test-agent",
+      "name": "QA Automator",
+      "prompt": "./subagents/tester.prompt.md"
+    }
+  ]
+}

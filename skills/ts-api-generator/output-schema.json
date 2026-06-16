@@ -1,0 +1,68 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "TypeScriptAPIGeneratorState",
+  "type": "object",
+  "properties": {
+    "projectPath": {
+      "type": "string"
+    },
+    "architecture": {
+      "type": "string",
+      "enum": [
+        "MVC",
+        "Clean Code",
+        "Hexagonal",
+        "null"
+      ],
+      "default": "null"
+    },
+    "dbType": {
+      "type": "string",
+      "enum": [
+        "PostgreSQL",
+        "MongoDB",
+        "MySQL",
+        "SQLite",
+        "null"
+      ],
+      "default": "null"
+    },
+    "dbUrl": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "default": "null"
+    },
+    "generateTests": {
+      "type": [
+        "boolean",
+        "null"
+      ],
+      "default": "null"
+    },
+    "nextAgent": {
+      "type": "string",
+      "enum": [
+        "SUPERVISOR",
+        "SCAFFOLD_AGENT",
+        "DATABASE_AGENT",
+        "TEST_AGENT",
+        "END"
+      ],
+      "default": "SUPERVISOR"
+    },
+    "logs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "projectPath",
+    "architecture",
+    "dbType",
+    "nextAgent"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "TypeScriptAPIGeneratorInput",
+  "type": "object",
+  "properties": {
+    "userPrompt": {
+      "type": "string",
+      "description": "O comando de texto ou intenção digitada pelo usuário na janela de chat do VS Code."
+    },
+    "workspaceRoot": {
+      "type": "string",
+      "description": "O caminho absoluto do diretório atualmente aberto no VS Code onde os arquivos serão gerados."
+    }
+  },
+  "required": [
+    "userPrompt",
+    "workspaceRoot"
+  ]
+}
